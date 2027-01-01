@@ -102,5 +102,25 @@ window.DAYS = [
    "files/3-03-4.bin",
    "files/3-03-5.bin"
   ]
+ },
+ {
+  "id": "2-00",
+  "code": "응용 듣기 00",
+  "label": "맛보기",
+  "data": "files/2-00.bin",
+  "files": [
+   "files/2-00-1.bin",
+   "files/2-00-2.bin"
+  ]
+ },
+ {
+  "id": "3-00",
+  "code": "심화 듣기 00",
+  "label": "맛보기",
+  "data": "files/3-00.bin",
+  "files": [
+   "files/3-00-1.bin",
+   "files/3-00-2.bin"
+  ]
  }
 ];
